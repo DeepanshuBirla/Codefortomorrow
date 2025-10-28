@@ -1,0 +1,18 @@
+{
+"name": "auth-api",
+"version": "1.0.0", 
+"main": "node.js",
+"scripts": {
+"start": "node index.js",
+"dev": "nodemon index.js"
+},
+"keywords": [],
+"author": "Deepanshu birla",
+"license": "ISC",
+"dependencies": { 
+"bcryptjs": "^2.4.3"
+},
+"devDependencies": {
+"nodemon": "^2.0.22"  
+}
+} 
